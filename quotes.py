@@ -1,0 +1,22 @@
+quotes = [
+    "🌟 Success is the sum of small efforts repeated day after day.",
+    "🚀 Dream big. Start small. Act now.",
+    "💪 Discipline beats motivation.",
+    "🎯 Your future is created by what you do today.",
+    "🌱 Small progress is still progress.",
+    "🔥 Failure is another step toward success.",
+    "⏳ Stay patient and trust the process.",
+    "🏆 Consistency creates greatness.",
+    "📚 Never stop learning.",
+    "✨ Believe in yourself.",
+    "💡 Every expert was once a beginner.",
+    "🌈 Your only limit is your mindset.",
+    "🛤️ Keep moving forward, one step at a time.",
+    "⚡ Great things never come from comfort zones.",
+    "🎉 Celebrate every small win.",
+    "❤️ Kindness costs nothing but means everything.",
+    "🌍 Be the reason someone smiles today.",
+    "🧠 Knowledge is power, but action creates results.",
+    "🌞 Every new day is another opportunity.",
+    "🏅 Success begins with self-belief."
+]
